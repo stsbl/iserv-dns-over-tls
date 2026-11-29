@@ -1,8 +1,9 @@
-stsbl-iserv-dns-over-tls (26.10.28.1) UNRELEASED; urgency=medium
+stsbl-iserv-dns-over-tls (26.11.29.1) unstable; urgency=medium
 
   * Refresh BIND and TLS tunnel configuration through IPv6 hooks.
+  * Updated translations
 
- -- Stadtteilschule Blankenese <repository@stsbl.de>  Wed, 28 Oct 2026 12:00:00 +0100
+ -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 13:31:04 +0100
 
 stsbl-iserv-dns-over-tls (24.03.13.1) stable; urgency=medium
 
